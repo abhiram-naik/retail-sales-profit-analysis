@@ -66,13 +66,14 @@ Gross Profit PY = CALCULATE ( [Gross Profit], SAMEPERIODLASTYEAR ( dim_date[date
 Gross Profit YoY % = DIVIDE ( [Gross Profit] - [Gross Profit PY], [Gross Profit PY] )
 
 // ---------- Customers (internet channel) ----------
-Customers = DISTINCTCOUNT ( fact_sales[customer_key] )
+Customers = DISTINCTCOUNTNOBLANK ( fact_sales[customer_key] )
 
 Repeat Customers =
 COUNTROWS (
     FILTER (
         VALUES ( fact_sales[customer_key] ),
-        CALCULATE ( DISTINCTCOUNT ( fact_sales[sales_order] ) ) > 1
+        NOT ISBLANK ( fact_sales[customer_key] )
+            && CALCULATE ( DISTINCTCOUNT ( fact_sales[sales_order] ) ) > 1
     )
 )
 

@@ -56,9 +56,21 @@ check table so the dashboard numbers match the Python results;
 30 June year end, loss lines, price as % of list, repeat customers) and
 [`powerbi/theme.json`](powerbi/theme.json) the colour theme.
 
-<!-- After building the dashboard, add screenshots here:
-![Overview](powerbi/screenshots/1_overview.png)
--->
+The report file is [`powerbi/retailSalesProfit.pbix`](powerbi/retailSalesProfit.pbix) (open it in
+Power BI Desktop). With no slicers applied it shows the same totals as the Python pipeline:
+revenue $109.81M, gross profit $12.55M, gross margin 11.43%, reseller revenue $80.45M at a 0.58% margin.
+
+**1. Overview**: KPIs, monthly revenue by channel, share of revenue vs share of profit, fiscal-year trend.
+![Overview page](powerbi/screenshots/1_overview.jpg)
+
+**2. Profitability**: loss lines, reseller profit by subcategory (red = loss), reseller price vs cost as % of list price, margin by category and channel.
+![Profitability page](powerbi/screenshots/2_profitability.jpg)
+
+**3. Territory and resellers**: revenue by region, margin by country, reseller business types, territory groups.
+![Territory and resellers page](powerbi/screenshots/3_territory_resellers.jpg)
+
+**4. Products and customers**: top 15 products by gross profit, customer and repeat-customer counts, category split, orders and average order value by fiscal year.
+![Products and customers page](powerbi/screenshots/4_products_customers.jpg)
 
 ## How it works
 
