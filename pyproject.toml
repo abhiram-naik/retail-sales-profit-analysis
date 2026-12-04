@@ -1,0 +1,9 @@
+[project]
+name = "retail-sales-profit-analysis"
+version = "1.0.0"
+description = "Retail sales and profit analysis: Python + SQL (DuckDB) + Power BI on the AdventureWorks sales sample"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

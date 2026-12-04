@@ -1,0 +1,267 @@
+profit_rank,product_name,category,subcategory,revenue,gross_profit,cumulative_profit_pct,cumulative_product_pct
+1,"Mountain-200 Black, 38",Bikes,Mountain Bikes,4400592.8,872822.12,6.95,0.38
+2,"Mountain-200 Black, 42",Bikes,Mountain Bikes,4009494.76,863800.75,13.84,0.75
+3,"Mountain-200 Silver, 38",Bikes,Mountain Bikes,3693678.03,829132.41,20.44,1.13
+4,"Mountain-200 Black, 46",Bikes,Mountain Bikes,3309673.22,808088.34,26.88,1.5
+5,"Mountain-200 Silver, 46",Bikes,Mountain Bikes,3434256.94,793957.25,33.21,1.88
+6,"Mountain-200 Silver, 42",Bikes,Mountain Bikes,3438478.86,775989.08,39.39,2.26
+7,"Road-150 Red, 48",Bikes,Road Bikes,1540803.06,470355.02,43.14,2.63
+8,"Road-150 Red, 62",Bikes,Road Bikes,1769096.69,466320.17,46.85,3.01
+9,"Road-150 Red, 52",Bikes,Road Bikes,1415563.61,421110.87,50.21,3.38
+10,"Road-150 Red, 56",Bikes,Road Bikes,1847818.63,406079.28,53.44,3.76
+11,"Road-150 Red, 44",Bikes,Road Bikes,1340419.94,391564.38,56.56,4.14
+12,"Road-250 Red, 58",Bikes,Road Bikes,1587008.18,236673.48,58.45,4.51
+13,"Road-250 Black, 52",Bikes,Road Bikes,2012447.78,235368.7,60.32,4.89
+14,"Road-250 Black, 58",Bikes,Road Bikes,1506377.63,205461.66,61.96,5.26
+15,"Road-250 Black, 48",Bikes,Road Bikes,2347655.95,202241.32,63.57,5.64
+16,"Road-250 Black, 44",Bikes,Road Bikes,2516857.31,169082.48,64.92,6.02
+17,"Touring-1000 Blue, 54",Bikes,Touring Bikes,743353.03,131312.67,65.96,6.39
+18,"Road-250 Red, 48",Bikes,Road Bikes,1343481.86,114783.66,66.88,6.77
+19,"Road-350-W Yellow, 44",Bikes,Road Bikes,694003.92,113778.56,67.78,7.14
+20,"Touring-1000 Blue, 50",Bikes,Touring Bikes,1071401.06,109623.36,68.66,7.52
+21,"Road-550-W Yellow, 42",Bikes,Road Bikes,932039.59,103282.94,69.48,7.89
+22,"Touring-1000 Blue, 46",Bikes,Touring Bikes,1586953.57,102051.8,70.29,8.27
+23,"Road-550-W Yellow, 44",Bikes,Road Bikes,717825.91,102029.22,71.11,8.65
+24,"Road-350-W Yellow, 42",Bikes,Road Bikes,1120066.36,98176.92,71.89,9.02
+25,"HL Mountain Frame - Silver, 38",Components,Mountain Frames,930780.68,96854.1,72.66,9.4
+26,"Road-250 Red, 52",Bikes,Road Bikes,1066766.61,96262.1,73.43,9.77
+27,Hitch Rack - 4-Bike,Accessories,Bike Racks,237096.16,95006.08,74.18,10.15
+28,"HL Mountain Frame - Black, 42",Components,Mountain Frames,901590.23,94331.2,74.94,10.53
+29,"Road-250 Red, 44",Bikes,Road Bikes,1448122.48,88808.65,75.64,10.9
+30,"Road-550-W Yellow, 40",Bikes,Road Bikes,1071291.78,80311.28,76.28,11.28
+31,"Mountain-100 Black, 44",Bikes,Mountain Bikes,1365852.38,78944.38,76.91,11.65
+32,"Touring-1000 Yellow, 54",Bikes,Touring Bikes,667158.15,78828.8,77.54,12.03
+33,"Sport-100 Helmet, Blue",Accessories,Helmets,165406.62,76488.25,78.15,12.41
+34,"Sport-100 Helmet, Red",Accessories,Helmets,157772.4,75188.33,78.75,12.78
+35,"Road-550-W Yellow, 38",Bikes,Road Bikes,1227910.08,75185.2,79.35,13.16
+36,"Sport-100 Helmet, Black",Accessories,Helmets,160869.52,74730.15,79.94,13.53
+37,"Road-550-W Yellow, 48",Bikes,Road Bikes,1233938.88,68095.2,80.49,13.91
+38,"Mountain-100 Silver, 44",Bikes,Mountain Bikes,1217210.36,68005.57,81.03,14.29
+39,"Mountain-100 Black, 48",Bikes,Mountain Bikes,1234276.03,65049.88,81.55,14.66
+40,"Road-750 Black, 44",Bikes,Road Bikes,290298.62,64864.49,82.06,15.04
+41,"Mountain-400-W Silver, 40",Bikes,Mountain Bikes,323703.82,64700.55,82.58,15.41
+42,"Mountain-100 Silver, 38",Bikes,Mountain Bikes,1291868.7,64265.58,83.09,15.79
+43,"Mountain-400-W Silver, 38",Bikes,Mountain Bikes,241773.76,63367.94,83.6,16.17
+44,"Touring-1000 Blue, 60",Bikes,Touring Bikes,1721242.51,61472.07,84.09,16.54
+45,"Mountain-400-W Silver, 46",Bikes,Mountain Bikes,227347.67,59016.53,84.56,16.92
+46,"Road-350-W Yellow, 40",Bikes,Road Bikes,1657198.18,58330.91,85.02,17.29
+47,"Road-750 Black, 52",Bikes,Road Bikes,515666.91,55863.74,85.47,17.67
+48,"Mountain-400-W Silver, 42",Bikes,Mountain Bikes,217457.87,55843.19,85.91,18.05
+49,"Classic Vest, S",Clothing,Vests,156398.07,55536.07,86.35,18.42
+50,"Road-750 Black, 58",Bikes,Road Bikes,361145.31,54609.87,86.79,18.8
+51,"Mountain-100 Silver, 48",Bikes,Mountain Bikes,1019657.0,54019.03,87.22,19.17
+52,"HL Mountain Frame - Black, 38",Components,Mountain Frames,501788.2,53201.32,87.64,19.55
+53,"HL Mountain Frame - Silver, 46",Components,Mountain Frames,499556.57,52983.57,88.06,19.92
+54,"Mountain-100 Silver, 42",Bikes,Mountain Bikes,1186494.85,52587.29,88.48,20.3
+55,"Women's Mountain Shorts, L",Clothing,Shorts,136774.02,51858.1,88.9,20.68
+56,"Mountain-100 Black, 42",Bikes,Mountain Bikes,1254722.73,51330.88,89.31,21.05
+57,"Women's Mountain Shorts, S",Clothing,Shorts,137164.13,50887.04,89.71,21.43
+58,Hydration Pack - 70 oz.,Accessories,Hydration Packs,105826.42,49042.86,90.1,21.8
+59,"Mountain-100 Black, 38",Bikes,Mountain Bikes,1339997.25,45496.87,90.46,22.18
+60,"Road-750 Black, 48",Bikes,Road Bikes,578174.31,43455.54,90.81,22.56
+61,"Touring-2000 Blue, 50",Bikes,Touring Bikes,286218.66,43060.1,91.15,22.93
+62,HL Mountain Rear Wheel,Components,Wheels,166013.28,42522.31,91.49,23.31
+63,HL Crankset,Components,Cranksets,148622.58,38395.62,91.8,23.68
+64,"Mountain-300 Black, 40",Bikes,Mountain Bikes,501648.88,37263.0,92.09,24.06
+65,"Mountain-300 Black, 44",Bikes,Mountain Bikes,484051.52,37020.27,92.39,24.44
+66,"Mountain-300 Black, 48",Bikes,Mountain Bikes,479071.9,36229.7,92.68,24.81
+67,"Classic Vest, M",Clothing,Vests,90250.6,36007.88,92.97,25.19
+68,"Mountain-300 Black, 38",Bikes,Mountain Bikes,442477.09,33147.27,93.23,25.56
+69,"Touring-2000 Blue, 46",Bikes,Touring Bikes,438867.48,32596.35,93.49,25.94
+70,HL Mountain Tire,Accessories,Tires and Tubes,48860.0,30586.36,93.73,26.32
+71,ML Mountain Rear Wheel,Components,Wheels,119193.52,30432.07,93.98,26.69
+72,HL Road Front Wheel,Components,Wheels,112286.41,29194.49,94.21,27.07
+73,Fender Set - Mountain,Accessories,Fenders,46619.58,29183.9,94.44,27.44
+74,"Women's Tights, L",Clothing,Tights,93554.46,28223.12,94.67,27.82
+75,"Women's Mountain Shorts, M",Clothing,Shorts,57685.76,27870.95,94.89,28.2
+76,"HL Mountain Frame - Silver, 42",Components,Mountain Frames,269874.01,27361.94,95.11,28.57
+77,"Women's Tights, S",Clothing,Tights,90550.91,26951.83,95.32,28.95
+78,"Men's Bib-Shorts, M",Clothing,Bib-Shorts,85581.11,25964.95,95.53,29.32
+79,"Mountain-500 Black, 48",Bikes,Mountain Bikes,157569.08,25302.8,95.73,29.7
+80,All-Purpose Bike Stand,Accessories,Bike Stands,39591.0,24783.97,95.93,30.08
+81,"Mountain-500 Black, 44",Bikes,Mountain Bikes,125925.67,22822.77,96.11,30.45
+82,"Half-Finger Gloves, M",Clothing,Gloves,54545.49,22230.67,96.28,30.83
+83,"ML Mountain Frame - Black, 48",Components,Mountain Frames,200026.42,22011.53,96.46,31.2
+84,"Mountain-500 Black, 42",Bikes,Mountain Bikes,136293.48,21996.55,96.64,31.58
+85,ML Mountain Tire,Accessories,Tires and Tubes,34818.39,21796.27,96.81,31.95
+86,ML Road Front Wheel,Components,Wheels,78986.43,20536.49,96.97,32.33
+87,"HL Mountain Frame - Silver, 48",Components,Mountain Frames,141635.1,19356.8,97.13,32.71
+88,"Road-350-W Yellow, 48",Bikes,Road Bikes,1774883.56,19052.34,97.28,33.08
+89,"Mountain-500 Black, 40",Bikes,Mountain Bikes,101734.12,18662.64,97.43,33.46
+90,HL Road Tire,Accessories,Tires and Tubes,27970.8,17509.72,97.57,33.83
+91,Touring Tire,Accessories,Tires and Tubes,27105.65,16968.1,97.7,34.21
+92,"Full-Finger Gloves, L",Clothing,Gloves,69622.2,16889.62,97.84,34.59
+93,"Mountain-500 Black, 52",Bikes,Mountain Bikes,96982.2,16856.53,97.97,34.96
+94,"ML Mountain Frame-W - Silver, 40",Components,Mountain Frames,195826.39,16587.63,98.1,35.34
+95,"Touring-2000 Blue, 60",Bikes,Touring Bikes,635723.72,16500.06,98.23,35.71
+96,"Road-650 Red, 58",Bikes,Road Bikes,304012.64,16174.58,98.36,36.09
+97,"Half-Finger Gloves, S",Clothing,Gloves,36490.55,16161.77,98.49,36.47
+98,Water Bottle - 30 oz.,Accessories,Bottles and Cages,28654.16,15935.33,98.62,36.84
+99,HL Fork,Components,Forks,61034.61,15793.85,98.75,37.22
+100,"ML Road Frame-W - Yellow, 44",Components,Road Frames,485700.55,15616.12,98.87,37.59
+101,LL Road Rear Wheel,Components,Wheels,58488.77,15207.05,98.99,37.97
+102,"Touring-1000 Yellow, 50",Bikes,Touring Bikes,981187.85,14964.34,99.11,38.35
+103,"Men's Bib-Shorts, S",Clothing,Bib-Shorts,46980.4,14610.97,99.23,38.72
+104,"ML Mountain Frame - Black, 44",Components,Mountain Frames,129529.46,14507.32,99.34,39.1
+105,"HL Mountain Frame - Black, 48",Components,Mountain Frames,106078.56,14497.4,99.46,39.47
+106,ML Road Tire,Accessories,Tires and Tubes,23140.74,14486.07,99.57,39.85
+107,LL Road Tire,Accessories,Tires and Tubes,22435.56,14044.62,99.68,40.23
+108,"Men's Sports Shorts, M",Clothing,Shorts,45516.3,13990.02,99.8,40.6
+109,"Full-Finger Gloves, M",Clothing,Gloves,47987.94,13558.97,99.9,40.98
+110,LL Mountain Tire,Accessories,Tires and Tubes,21541.38,13484.87,100.01,41.35
+111,ML Mountain Handlebars,Components,Handlebars,51753.71,13386.66,100.12,41.73
+112,"Road-650 Black, 62",Bikes,Road Bikes,312250.81,13303.14,100.22,42.11
+113,Front Brakes,Components,Brakes,50299.31,12990.66,100.33,42.48
+114,"HL Road Frame - Red, 44",Components,Road Frames,395182.7,12878.81,100.43,42.86
+115,"HL Road Frame - Red, 62",Components,Road Frames,394255.57,12743.18,100.53,43.23
+116,Mountain Bottle Cage,Accessories,Bottles and Cages,20229.75,12663.74,100.63,43.61
+117,"HL Road Frame - Black, 44",Components,Road Frames,375026.98,12332.72,100.73,43.98
+118,"ML Mountain Frame - Black, 38",Components,Mountain Frames,107557.58,12046.46,100.83,44.36
+119,"Road-650 Black, 60",Bikes,Road Bikes,521898.26,12046.43,100.92,44.74
+120,"ML Mountain Frame-W - Silver, 42",Components,Mountain Frames,136970.66,11962.09,101.02,45.11
+121,"Road-650 Black, 48",Bikes,Road Bikes,310382.82,11921.86,101.11,45.49
+122,LL Crankset,Components,Cranksets,44855.24,11662.35,101.21,45.86
+123,Front Derailleur,Components,Derailleurs,44484.27,11458.91,101.3,46.24
+124,HL Road Handlebars,Components,Handlebars,43395.6,11282.86,101.39,46.62
+125,"LL Road Frame - Red, 60",Components,Road Frames,195434.32,11152.63,101.48,46.99
+126,"Half-Finger Gloves, L",Clothing,Gloves,22912.26,11059.81,101.56,47.37
+127,"LL Road Frame - Red, 44",Components,Road Frames,194692.6,10938.35,101.65,47.74
+128,"Men's Bib-Shorts, L",Clothing,Bib-Shorts,34178.2,10680.67,101.74,48.12
+129,"ML Road Frame-W - Yellow, 38",Components,Road Frames,303330.84,10455.74,101.82,48.5
+130,HL Mountain Front Wheel,Components,Wheels,39988.64,10397.04,101.9,48.87
+131,"ML Road Frame-W - Yellow, 48",Components,Road Frames,301286.79,10394.87,101.99,49.25
+132,HL Bottom Bracket,Components,Bottom Brackets,39581.44,10291.15,102.07,49.62
+133,ML Headset,Components,Headsets,39909.11,9979.44,102.15,50.0
+134,HL Mountain Pedal,Components,Pedals,38018.33,9790.04,102.23,50.38
+135,Mountain Tire Tube,Accessories,Tires and Tubes,15444.05,9667.85,102.3,50.75
+136,Road Bottle Cage,Accessories,Bottles and Cages,15390.88,9634.62,102.38,51.13
+137,"Touring-2000 Blue, 54",Bikes,Touring Bikes,772302.01,9599.7,102.46,51.5
+138,HL Mountain Handlebars,Components,Handlebars,34375.35,8937.59,102.53,51.88
+139,ML Mountain Front Wheel,Components,Wheels,33360.39,8673.7,102.6,52.26
+140,HL Road Pedal,Components,Pedals,32849.54,8540.85,102.66,52.63
+141,Bike Wash - Dissolver,Accessories,Cleaners,18406.97,8538.59,102.73,53.01
+142,"LL Road Frame - Black, 52",Components,Road Frames,299595.52,8385.48,102.8,53.38
+143,"LL Mountain Frame - Silver, 42",Components,Mountain Frames,100569.36,8318.51,102.86,53.76
+144,"Road-650 Black, 44",Bikes,Road Bikes,509245.01,8244.58,102.93,54.14
+145,"LL Mountain Frame - Black, 44",Components,Mountain Frames,93584.42,8093.8,102.99,54.51
+146,"Classic Vest, L",Clothing,Vests,12839.7,7923.66,103.06,54.89
+147,"LL Road Frame - Red, 62",Components,Road Frames,136714.4,7808.52,103.12,55.26
+148,"Road-650 Red, 52",Bikes,Road Bikes,523630.15,7570.03,103.18,55.64
+149,"LL Road Frame - Red, 48",Components,Road Frames,131626.17,7569.36,103.24,56.02
+150,Rear Derailleur,Components,Derailleurs,25725.23,6688.57,103.29,56.39
+151,ML Road Pedal,Components,Pedals,24624.89,6402.45,103.35,56.77
+152,"Mountain-500 Silver, 40",Bikes,Mountain Bikes,145089.43,6391.38,103.4,57.14
+153,"Men's Sports Shorts, S",Clothing,Shorts,20365.0,6334.07,103.45,57.52
+154,"LL Mountain Frame - Silver, 40",Components,Mountain Frames,69934.28,6023.82,103.49,57.89
+155,Road Tire Tube,Accessories,Tires and Tubes,9480.24,5934.54,103.54,58.27
+156,"LL Mountain Frame - Silver, 52",Components,Mountain Frames,67332.75,5880.39,103.59,58.65
+157,LL Mountain Front Wheel,Components,Wheels,22462.85,5821.86,103.64,59.02
+158,"LL Road Frame - Black, 58",Components,Road Frames,177635.9,5751.84,103.68,59.4
+159,LL Mountain Handlebars,Components,Handlebars,22008.27,5657.28,103.73,59.77
+160,"Touring-3000 Blue, 62",Bikes,Touring Bikes,135284.01,5618.02,103.77,60.15
+161,"Women's Tights, M",Clothing,Tights,17727.64,5539.88,103.81,60.53
+162,"LL Mountain Frame - Black, 42",Components,Mountain Frames,63396.7,5536.65,103.86,60.9
+163,LL Road Pedal,Components,Pedals,21087.19,5482.64,103.9,61.28
+164,"Racing Socks, L",Clothing,Socks,13784.59,5469.62,103.95,61.65
+165,"LL Mountain Frame - Silver, 44",Components,Mountain Frames,58777.53,5133.23,103.99,62.03
+166,HL Road Rear Wheel,Components,Wheels,19709.71,5124.53,104.03,62.41
+167,"Mountain-500 Silver, 44",Bikes,Mountain Bikes,122512.43,5081.41,104.07,62.78
+168,"Short-Sleeve Classic Jersey, M",Clothing,Jerseys,21973.93,5054.0,104.11,63.16
+169,"LL Mountain Frame - Black, 48",Components,Mountain Frames,57851.36,5052.35,104.15,63.53
+170,Cable Lock,Accessories,Locks,16225.22,5025.85,104.19,63.91
+171,"Men's Sports Shorts, L",Clothing,Shorts,16017.33,5005.4,104.23,64.29
+172,HL Headset,Components,Headsets,19083.69,4961.76,104.27,64.66
+173,"Long-Sleeve Logo Jersey, S",Clothing,Jerseys,21445.71,4932.51,104.31,65.04
+174,Patch Kit/8 Patches,Accessories,Tires and Tubes,8232.6,4922.23,104.35,65.41
+175,LL Mountain Rear Wheel,Components,Wheels,18005.27,4681.36,104.38,65.79
+176,Touring Tire Tube,Accessories,Tires and Tubes,7425.12,4648.07,104.42,66.17
+177,LL Fork,Components,Forks,16897.08,4393.24,104.46,66.54
+178,HL Mountain Seat/Saddle,Components,Saddles,16392.1,4261.92,104.49,66.92
+179,Minipump,Accessories,Pumps,13514.69,4196.82,104.52,67.29
+180,"Racing Socks, M",Clothing,Socks,9387.15,4185.67,104.56,67.67
+181,Rear Brakes,Components,Brakes,15719.4,4087.04,104.59,68.05
+182,"ML Mountain Frame-W - Silver, 46",Components,Mountain Frames,41069.35,3586.72,104.62,68.42
+183,"Full-Finger Gloves, S",Clothing,Gloves,11237.44,3511.69,104.65,68.8
+184,HL Touring Seat/Saddle,Components,Saddles,13454.78,3498.23,104.67,69.17
+185,ML Mountain Pedal,Components,Pedals,12852.63,3341.67,104.7,69.55
+186,ML Mountain Seat/Saddle,Components,Saddles,12497.17,3217.21,104.73,69.92
+187,LL Bottom Bracket,Components,Bottom Brackets,12244.93,3183.67,104.75,70.3
+188,HL Touring Handlebars,Components,Handlebars,12087.24,3142.68,104.78,70.68
+189,"ML Road Frame-W - Yellow, 40",Components,Road Frames,68167.51,2924.89,104.8,71.05
+190,LL Mountain Pedal,Components,Pedals,10908.01,2836.06,104.82,71.43
+191,"Road-650 Red, 48",Bikes,Road Bikes,877539.16,2790.41,104.84,71.8
+192,ML Road Rear Wheel,Components,Wheels,10574.78,2749.45,104.87,72.18
+193,ML Crankset,Components,Cranksets,10464.79,2720.84,104.89,72.56
+194,"Mountain-500 Silver, 52",Bikes,Mountain Bikes,161293.35,2561.13,104.91,72.93
+195,Chain,Components,Chains,9377.71,2422.08,104.93,73.31
+196,"Mountain Bike Socks, M",Clothing,Socks,6060.39,2300.68,104.95,73.68
+197,"HL Road Frame - Black, 48",Components,Road Frames,89872.17,2217.16,104.96,74.06
+198,"HL Road Frame - Red, 48",Components,Road Frames,89872.17,2217.16,104.98,74.44
+199,"Mountain-500 Silver, 48",Bikes,Mountain Bikes,142897.27,2041.69,105.0,74.81
+200,"HL Mountain Frame - Black, 44",Components,Mountain Frames,13765.92,1881.34,105.01,75.19
+201,Touring Pedal,Components,Pedals,7143.32,1857.26,105.03,75.56
+202,"LL Road Frame - Black, 44",Components,Road Frames,45164.68,1651.19,105.04,75.94
+203,"ML Mountain Frame - Black, 40",Components,Mountain Frames,14229.41,1593.7,105.05,76.32
+204,LL Mountain Seat/Saddle,Components,Saddles,5636.96,1458.63,105.07,76.69
+205,"LL Road Frame - Red, 52",Components,Road Frames,20104.44,1428.43,105.08,77.07
+206,LL Road Handlebars,Components,Handlebars,5422.54,1409.85,105.09,77.44
+207,"ML Road Frame - Red, 48",Components,Road Frames,89224.5,1189.65,105.1,77.82
+208,"Mountain-500 Silver, 42",Bikes,Mountain Bikes,141360.5,1121.35,105.11,78.2
+209,HL Road Seat/Saddle,Components,Saddles,4232.26,1100.38,105.12,78.57
+210,"Road-650 Black, 58",Bikes,Road Bikes,866250.27,1060.31,105.12,78.95
+211,"LL Road Frame - Black, 60",Components,Road Frames,24844.69,786.79,105.13,79.32
+212,"LL Mountain Frame - Silver, 48",Components,Mountain Frames,6970.92,608.79,105.13,79.7
+213,ML Touring Seat/Saddle,Components,Saddles,1972.66,512.89,105.14,80.08
+214,LL Headset,Components,Headsets,1949.4,506.84,105.14,80.45
+215,"ML Road Frame - Red, 52",Components,Road Frames,32120.82,428.27,105.15,80.83
+216,LL Touring Handlebars,Components,Handlebars,1548.62,402.64,105.15,81.2
+217,LL Touring Seat/Saddle,Components,Saddles,1480.75,384.99,105.15,81.58
+218,"Mountain Bike Socks, L",Clothing,Socks,513.0,207.33,105.15,81.95
+219,"LL Mountain Frame - Black, 52",Components,Mountain Frames,2248.11,196.34,105.16,82.33
+220,"ML Mountain Frame-W - Silver, 38",Components,Mountain Frames,1529.18,133.55,105.16,82.71
+221,"LL Mountain Frame - Black, 40",Components,Mountain Frames,1198.99,104.71,105.16,83.08
+222,"HL Touring Frame - Blue, 50",Components,Touring Frames,74690.9,74.69,105.16,83.46
+223,"HL Touring Frame - Blue, 46",Components,Touring Frames,68667.44,68.66,105.16,83.83
+224,"LL Touring Frame - Blue, 50",Components,Touring Frames,63216.43,63.23,105.16,84.21
+225,"HL Touring Frame - Yellow, 46",Components,Touring Frames,52404.1,52.4,105.16,84.59
+226,"HL Touring Frame - Yellow, 50",Components,Touring Frames,49994.72,49.99,105.16,84.96
+227,"LL Touring Frame - Yellow, 50",Components,Touring Frames,45611.86,45.62,105.16,85.34
+228,LL Road Seat/Saddle,Components,Saddles,162.72,42.31,105.16,85.71
+229,"LL Touring Frame - Blue, 54",Components,Touring Frames,42210.97,42.22,105.16,86.09
+230,"LL Touring Frame - Yellow, 58",Components,Touring Frames,7201.87,7.2,105.16,86.47
+231,"LL Touring Frame - Blue, 44",Components,Touring Frames,5001.3,5.0,105.16,86.84
+232,"LL Touring Frame - Blue, 62",Components,Touring Frames,3000.78,3.0,105.16,87.22
+233,"LL Touring Frame - Blue, 58",Components,Touring Frames,800.21,0.8,105.16,87.59
+234,"LL Touring Frame - Yellow, 44",Components,Touring Frames,58699.39,-57.07,105.16,87.97
+235,"Road-650 Red, 62",Bikes,Road Bikes,874190.41,-264.1,105.16,88.35
+236,"LL Touring Frame - Yellow, 62",Components,Touring Frames,69127.14,-421.33,105.16,88.72
+237,"HL Touring Frame - Yellow, 60",Components,Touring Frames,232378.26,-496.55,105.15,89.1
+238,AWC Logo Cap,Clothing,Caps,51229.45,-1203.2,105.14,89.47
+239,"Touring-3000 Blue, 44",Bikes,Touring Bikes,133365.03,-1376.85,105.13,89.85
+240,"HL Touring Frame - Blue, 60",Components,Touring Frames,221720.95,-1525.96,105.12,90.23
+241,"Road-450 Red, 48",Bikes,Road Bikes,136467.86,-1546.63,105.11,90.6
+242,"HL Touring Frame - Yellow, 54",Components,Touring Frames,323268.26,-1673.34,105.09,90.98
+243,"HL Touring Frame - Blue, 54",Components,Touring Frames,324333.1,-1811.98,105.08,91.35
+244,"Road-450 Red, 44",Bikes,Road Bikes,302678.72,-3430.35,105.05,91.73
+245,"Road-450 Red, 60",Bikes,Road Bikes,306177.9,-3470.0,105.02,92.11
+246,"Touring-3000 Yellow, 58",Bikes,Touring Bikes,130898.58,-4304.75,104.99,92.48
+247,"Long-Sleeve Logo Jersey, XL",Clothing,Jerseys,95611.2,-5525.7,104.95,92.86
+248,"Road-450 Red, 58",Bikes,Road Bikes,507978.3,-6921.93,104.89,93.23
+249,"Road-450 Red, 52",Bikes,Road Bikes,621103.74,-7039.15,104.83,93.61
+250,"Road-650 Black, 52",Bikes,Road Bikes,1040091.01,-8085.49,104.77,93.98
+251,"Short-Sleeve Classic Jersey, S",Clothing,Jerseys,71606.07,-9667.77,104.69,94.36
+252,"Long-Sleeve Logo Jersey, M",Clothing,Jerseys,115249.22,-10099.65,104.61,94.74
+253,"Touring-3000 Blue, 58",Bikes,Touring Bikes,210946.18,-11470.22,104.52,95.11
+254,"Touring-3000 Yellow, 54",Bikes,Touring Bikes,196809.98,-12224.52,104.42,95.49
+255,"Road-650 Red, 60",Bikes,Road Bikes,1010327.74,-17610.64,104.28,95.86
+256,"Short-Sleeve Classic Jersey, L",Clothing,Jerseys,98472.72,-19925.19,104.12,96.24
+257,"Touring-3000 Yellow, 50",Bikes,Touring Bikes,291747.26,-24803.87,103.93,96.62
+258,"Long-Sleeve Logo Jersey, L",Clothing,Jerseys,198754.98,-26199.66,103.72,96.99
+259,"Touring-3000 Blue, 54",Bikes,Touring Bikes,290075.12,-26476.01,103.51,97.37
+260,"Short-Sleeve Classic Jersey, XL",Clothing,Jerseys,129145.57,-31489.8,103.26,97.74
+261,"Touring-3000 Yellow, 44",Bikes,Touring Bikes,358121.89,-34567.63,102.98,98.12
+262,"Touring-3000 Yellow, 62",Bikes,Touring Bikes,351547.71,-37911.7,102.68,98.5
+263,"Touring-3000 Blue, 50",Bikes,Touring Bikes,348581.51,-39493.57,102.36,98.87
+264,"Touring-1000 Yellow, 46",Bikes,Touring Bikes,1426372.87,-62974.72,101.86,99.25
+265,"Road-650 Red, 44",Bikes,Road Bikes,937703.03,-100988.24,101.06,99.62
+266,"Touring-1000 Yellow, 60",Bikes,Touring Bikes,1518133.1,-132745.72,100.0,100.0

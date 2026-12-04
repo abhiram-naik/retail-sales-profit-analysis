@@ -1,0 +1,4 @@
+order_bucket,customers,customer_share_pct,revenue,revenue_share_pct,avg_revenue_per_customer
+1 order,11619,62.86,6747965.5,22.98,580.77
+2 orders,5454,29.51,15978689.95,54.43,2929.72
+3+ orders,1411,7.63,6632021.76,22.59,4700.23

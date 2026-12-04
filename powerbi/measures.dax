@@ -1,0 +1,87 @@
+// =====================================================================
+// Retail Sales & Profit dashboard: DAX measures
+// Create a table called "_Measures" (Home > Enter data > name it _Measures,
+// load it) and add each measure below to it (Modeling > New measure).
+// Table names match the CSVs in data/processed/.
+// =====================================================================
+
+// ---------- Core ----------
+Revenue = SUM ( fact_sales[sales_amount] )
+
+Product Cost = SUM ( fact_sales[total_product_cost] )
+
+Gross Profit = [Revenue] - [Product Cost]
+
+Gross Margin % = DIVIDE ( [Gross Profit], [Revenue] )
+
+Orders = DISTINCTCOUNT ( fact_sales[sales_order] )
+
+Units = SUM ( fact_sales[quantity] )
+
+Avg Order Value = DIVIDE ( [Revenue], [Orders] )
+
+Discount Given = SUM ( fact_sales[discount_amount] )
+
+Discount % = DIVIDE ( [Discount Given], SUM ( fact_sales[extended_amount] ) )
+
+// ---------- Loss analysis ----------
+Loss Lines =
+CALCULATE ( COUNTROWS ( fact_sales ), fact_sales[gross_profit] < 0 )
+
+Loss Line % = DIVIDE ( [Loss Lines], COUNTROWS ( fact_sales ) )
+
+Loss Amount =
+CALCULATE ( SUM ( fact_sales[gross_profit] ), fact_sales[gross_profit] < 0 )
+
+// Price actually charged as a share of list price (needs the relationship to dim_product)
+Price % of List =
+DIVIDE (
+    [Revenue],
+    SUMX ( fact_sales, fact_sales[quantity] * RELATED ( dim_product[list_price] ) )
+)
+
+Cost % of List =
+DIVIDE (
+    [Product Cost],
+    SUMX ( fact_sales, fact_sales[quantity] * RELATED ( dim_product[list_price] ) )
+)
+
+// ---------- Share of total (ignores the channel filter) ----------
+Revenue Share % =
+DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALL ( fact_sales[channel] ) ) )
+
+Profit Share % =
+DIVIDE ( [Gross Profit], CALCULATE ( [Gross Profit], ALL ( fact_sales[channel] ) ) )
+
+// ---------- Time intelligence (fiscal year ends 30 June) ----------
+// Requires dim_date marked as date table (Table tools > Mark as date table > date).
+Revenue FYTD = TOTALYTD ( [Revenue], dim_date[date], "06-30" )
+
+Revenue PY = CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+Revenue YoY % = DIVIDE ( [Revenue] - [Revenue PY], [Revenue PY] )
+
+Gross Profit PY = CALCULATE ( [Gross Profit], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+Gross Profit YoY % = DIVIDE ( [Gross Profit] - [Gross Profit PY], [Gross Profit PY] )
+
+// ---------- Customers (internet channel) ----------
+Customers = DISTINCTCOUNT ( fact_sales[customer_key] )
+
+Repeat Customers =
+COUNTROWS (
+    FILTER (
+        VALUES ( fact_sales[customer_key] ),
+        CALCULATE ( DISTINCTCOUNT ( fact_sales[sales_order] ) ) > 1
+    )
+)
+
+Repeat Customer % = DIVIDE ( [Repeat Customers], [Customers] )
+
+// ---------- Formatting helpers ----------
+// Use as conditional-format "field value" for bar colours: red for loss, blue for profit.
+Profit Colour = IF ( [Gross Profit] < 0, "#EC4647", "#257DE0" )
+
+// Dynamic title for the KPI page
+KPI Title =
+"Revenue " & FORMAT ( [Revenue], "$#,##0.0,,M" ) & " · Gross margin " & FORMAT ( [Gross Margin %], "0.0%" )

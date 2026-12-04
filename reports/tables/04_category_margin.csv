@@ -1,0 +1,51 @@
+category,subcategory,channel,units,revenue,gross_profit,margin_pct
+Bikes,Touring Bikes,Reseller,12584.0,10451490.22,-1237594.98,-11.84
+Bikes,Road Bikes,Reseller,39080.0,29358206.96,-1172396.95,-3.99
+Clothing,Jerseys,Reseller,19379.0,579308.71,-132699.92,-22.91
+Clothing,Caps,Reseller,6121.0,31541.35,-5731.46,-18.17
+Components,Touring Frames,Reseller,3725.0,1642327.69,-5573.41,-0.34
+Accessories,Tires and Tubes,Reseller,674.0,925.21,347.93,37.61
+Components,Chains,Reseller,774.0,9377.71,2422.08,25.83
+Accessories,Bottles and Cages,Reseller,2571.0,7476.6,2678.35,35.82
+Clothing,Socks,Internet,568.0,5106.32,3196.53,62.6
+Accessories,Cleaners,Reseller,2411.0,11188.37,4019.75,35.93
+Accessories,Pumps,Reseller,1130.0,13514.69,4196.82,31.05
+Accessories,Cleaners,Internet,908.0,7218.6,4518.84,62.6
+Clothing,Caps,Internet,2190.0,19688.1,4528.26,23.0
+Accessories,Locks,Reseller,1086.0,16225.22,5025.85,30.98
+Clothing,Socks,Reseller,4649.0,24638.81,8966.78,36.39
+Components,Bottom Brackets,Reseller,921.0,51826.37,13474.82,26.0
+Components,Saddles,Reseller,2145.0,55829.39,14476.55,25.93
+Components,Headsets,Reseller,1009.0,60942.2,15448.05,25.35
+Components,Brakes,Reseller,1035.0,66018.71,17077.7,25.87
+Components,Derailleurs,Reseller,1166.0,70209.5,18147.48,25.85
+Components,Forks,Reseller,634.0,77931.69,20187.09,25.9
+Clothing,Gloves,Internet,1430.0,35020.7,21922.9,62.6
+Clothing,Vests,Internet,562.0,35687.0,22340.06,62.6
+Accessories,Hydration Packs,Reseller,2028.0,65518.75,23810.29,36.34
+Accessories,Bike Racks,Internet,328.0,39360.0,24639.36,62.6
+Accessories,Bike Stands,Internet,249.0,39591.0,24783.97,62.6
+Accessories,Hydration Packs,Internet,733.0,40307.67,25232.57,62.6
+Accessories,Fenders,Internet,2121.0,46619.58,29183.9,62.6
+Accessories,Bottles and Cages,Internet,7981.0,56798.19,35555.35,62.6
+Components,Pedals,Reseller,3931.0,147483.91,38250.97,25.94
+Clothing,Jerseys,Internet,3332.0,172950.68,39778.66,23.0
+Components,Handlebars,Reseller,3950.0,170591.32,44219.56,25.92
+Clothing,Shorts,Internet,1019.0,71319.81,44646.16,62.6
+Clothing,Bib-Shorts,Reseller,3111.0,166739.71,51256.59,30.74
+Components,Cranksets,Reseller,1107.0,203942.62,52778.81,25.88
+Clothing,Tights,Reseller,4562.0,201833.01,60714.84,30.08
+Clothing,Gloves,Reseller,11553.0,207775.17,61489.62,29.59
+Accessories,Bike Racks,Reseller,2838.0,197736.16,70366.72,35.59
+Clothing,Vests,Reseller,6176.0,223801.37,77127.55,34.46
+Accessories,Helmets,Reseller,13101.0,258712.93,85346.9,32.99
+Clothing,Shorts,Reseller,8946.0,342202.72,111299.43,32.52
+Components,Road Frames,Reseller,11747.0,3849853.34,138871.18,3.61
+Accessories,Helmets,Internet,6440.0,225335.6,141059.83,62.6
+Accessories,Tires and Tubes,Internet,17332.0,245529.32,153700.75,62.6
+Components,Wheels,Reseller,5263.0,679070.07,175340.35,25.82
+Components,Mountain Frames,Reseller,11620.0,4713672.15,487845.26,10.35
+Bikes,Mountain Bikes,Reseller,23351.0,26492684.38,1419292.04,5.36
+Bikes,Touring Bikes,Internet,2167.0,3844801.05,1454872.7,37.84
+Bikes,Mountain Bikes,Internet,4970.0,9952759.56,4513624.11,45.35
+Bikes,Road Bikes,Internet,8068.0,14520584.04,5537299.7,38.13

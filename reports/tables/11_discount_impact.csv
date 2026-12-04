@@ -1,0 +1,4 @@
+channel,price_type,lines,units,discount_given,avg_discount_pct,revenue,margin_pct
+Internet,full price,60398,60398.0,0.0,0.0,29358677.22,41.15
+Reseller,discounted,3282,33819.0,527507.89,8.87,5422689.03,-33.66
+Reseller,full price,57573,180559.0,0.0,0.0,75027907.96,3.06
